@@ -1,0 +1,17 @@
+{
+  "name": "planner-2027",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/logic.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bodoni-moda": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@supabase/supabase-js": "^2.121.0",
+    "esbuild": "^0.28.2",
+    "pg": "^8.23.1",
+    "preact": "^11.3.0"
+  }
+}
